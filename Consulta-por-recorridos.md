@@ -1,7 +1,7 @@
 Este endpoint sirve para consultar por recorridos.
 
 ```
-GET /2.0/colsultar_gba
+GET /2.0/consultar_gba?
 ```
 
 Se debe realizar sobre el servidor: `https://recorridos.usig.buenosaires.gob.ar/`.
@@ -34,7 +34,9 @@ Se debe realizar sobre el servidor: `https://recorridos.usig.buenosaires.gob.ar/
 
 ## Respuesta
 
-
+```
+> https://recorridos.usig.buenosaires.gob.ar/2.0/consultar_gba?callback=jsonp_cb&tipo=transporte&gml=true&precargar=3&opciones_caminata=800&opciones_medios_colectivo=true&opciones_medios_subte=true&opciones_medios_tren=true&opciones_prioridad=avenidas&opciones_incluir_autopistas=true&opciones_cortes=true&max_results=10&trackVisits=false&origen=107204.51275668424%2C102278.59760261847&origen_calles2=0&origen_calles=0&origen_calle_altura=0&destino=106062.80468555214%2C104636.0048385304&destino_calles2=0&destino_calles=0&destino_calle_altura=0
+```
 
 
 
