@@ -4,7 +4,7 @@ En las paginas de la wiki se encuentra como utilizar la api de la pagina [Como L
 Los request de la api se realizan mediante `JSONP`. Los ejemplos utilizan una funcion `JsonP` para realizar los request.
 
 ```
-!funcion(){
+!function(){
   var counter = 0;
   window.JsonP = function JsonP(url, cb){
     var cbName = "cb_"+(counter++);
