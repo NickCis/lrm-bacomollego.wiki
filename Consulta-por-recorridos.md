@@ -7,7 +7,9 @@ GET /2.0/colsultar_gba
 Se debe realizar sobre el servidor: `https://recorridos.usig.buenosaires.gob.ar/`.
 
 ## Par&aacute;metros
+
 | Nombre | Tipo | Descripci&oacute;n |
+| ------ | ---- | ------------------ |
 | `callback` | `String` | Nombre funcion jsonp a ser llamada |
 | `tipo` | `Enum` | `transporte` para consultar por transporte p&uacute;blico |
 | `gml` | `Bool` | `true` para que devuelva el `gml` del recorrido |
