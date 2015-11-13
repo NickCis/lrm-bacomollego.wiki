@@ -23,11 +23,11 @@ Se debe realizar sobre el servidor: `https://recorridos.usig.buenosaires.gob.ar/
 | `opciones_cortes` | `Bool` | `true` |
 | `max_results` | `Int` | |
 | `trackVisits` | `Bool`| `false` |
-| `origen` | `Par de coordenadas` | Origen desde donde se quiere viajar |
+| `origen` | `Par de coordenadas separadas por coma` | Origen desde donde se quiere viajar en sistema [tmerc](Conversion-de-coordenadas) |
 | `origen_calles2` | ? | `0` |
 | `origen_calles` | ? | `0` |
 | `origen_calle_altura` | ? | `0` |
-| `destino` | `Par de coordenadas` | Destino hasta donde se quiere viajar | 
+| `destino` | `Par de coordenadas separadas por coma` | Destino hasta donde se quiere viajar en sistema [tmerc](Conversion-de-coordenadas) | 
 | `destino_calles2` | ? | `0` |
 | `destino_calles` | ? | `0` |
 | `destino_calle_altura` | ? | `0` |
