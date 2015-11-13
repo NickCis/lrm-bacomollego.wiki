@@ -1,7 +1,12 @@
 
-En las paginas de la wiki se encuentra como utilizar la api de la pagina [Como Llego](https://mapa.buenosaires.gob.ar/comollego/). Esta api no es oficial, asi que, podria dejar de andar en cualquier momento.
+En las paginas de la wiki se encuentra como utilizar la api de la pagina [Como Llego](https://mapa.buenosaires.gob.ar/comollego/).
 
-Los request de la api se realizan mediante `JSONP`. Los ejemplos utilizan una funcion `JsonP` para realizar los request.
+Esta api no es oficial, asi que, podria dejar de andar en cualquier momento.
+
+
+## JsonP
+
+Los request de la api se realizan mediante `JSONP`. Una implementaci&oacute;n muy sencilla para utilizarla en el navegador podr&iacute;a ser la siguiente:
 
 ```
 !function(){
