@@ -26,7 +26,7 @@ Para convertir desde y hacia `EPSG97433` se puede utilizar la libreria [proj4](h
       [b.y, b.x];
   };
   window.convertirCoords_LatLng2Tmerc == function convertirCoords_Tmer2LatLng(a){
-    var b = proj4.toPoint(a);
+    var b = proj4.toPoint([a[1], a[0]]);
     return proj4.transform(wsg, tmerc, b),
       [b.y, b.x];
   };
