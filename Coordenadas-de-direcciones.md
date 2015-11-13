@@ -24,7 +24,7 @@ jsonp_cb({
 })
 ```
 
-Tener en cuenta que las coordenadas `x` e `y` estan en `EPSG:97433`.
+Tener en cuenta que las coordenadas `x` e `y` estan en [`EPSG:97433`](Conversion-de-coordenadas).
 
 
 
