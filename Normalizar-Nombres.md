@@ -308,7 +308,7 @@ jsonp_cb({
 ```
 
 ### Respuesta con coordeandas
-Se pide la direccion: `Presidente Rivadavia, Almirante Brown`.
+Se pide la direccion: `Presidente Rivadavia 2500, Almirante Brown`.
 ```
 > https://servicios.usig.buenosaires.gob.ar/normalizar?maxOptions=3&direccion=Presidente%20Rivadavia%202500%2C%20Almirante%20Brown&callback=json_p
 json_p({
