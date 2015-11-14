@@ -6,6 +6,8 @@ GET /auto/viaroute?
 
 Se debe realizar sobre el servidor `https://ruteo.usig.buenosaires.gob.ar/`
 
+**Nota:** Para consultar por caminos a pie o en bici, reemplaza `auto` por `pie` o `bici` respectivamente.
+
 ## Par&aacute;metros
 
 | Nombre | Tipo | Descri&oacute;n |
