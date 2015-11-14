@@ -195,3 +195,22 @@ Con la ayuda de google encontre una *especificaci&oacute;n* de la API que *ofrec
 	Ejemplo:
 		http://ws.usig.buenosaires.gob.ar/geocoder/2.2/smp?cod_calle=3001&altura=5790
 ```		
+
+## Servicio de consulta de datos útiles - USIG - Datos Útiles
+
+Url base: `http://ws.usig.buenosaires.gob.ar/datos_utiles`
+```
+USIG - Datos Útiles
+
+Consulta de Barrio, Comuna, Comisaría, Área Hospitalaria, Región Sanitaria y Distrito Escolar para un lugar determinado.
+
+Parámetros:
+	
+	Float x Coordenada x del lugar a consultar
+	Float y Coordenada y del lugar a consultar
+	
+	o bien:
+	
+	String calle Nombre de la calle o intersección de calles
+	Integer altura Altura de la calle correspondiente a la dirección o vacío en caso de intersección
+```
