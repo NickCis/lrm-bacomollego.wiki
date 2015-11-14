@@ -1,4 +1,4 @@
-Este endpoint sirve para consultar por recorridos.
+Este endpoint sirve para consultar por recorridos en transporte p&uacute;blico.
 
 ```
 GET /2.0/consultar_gba?
