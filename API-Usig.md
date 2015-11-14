@@ -10,6 +10,8 @@ Con la ayuda de google encontre una *especificaci&oacute;n* de la API que *ofrec
 
 ## Web Services REST - USIG - Servicios REST v1.1
 
+Url base: `http://ws.usig.buenosaires.gob.ar/rest`
+
 ```		
 /convertir_coordenadas/
 
@@ -126,6 +128,9 @@ Con la ayuda de google encontre una *especificaci&oacute;n* de la API que *ofrec
 ```
 
 ## Servicio de Geocodificación REST v2.2 - USIG - GeoCoder v2.2
+
+Url Base: `http://ws.usig.buenosaires.gob.ar/geocoder/2.2`
+
 ```		
 /geocoding/
 
