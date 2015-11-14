@@ -1,12 +1,14 @@
 Este endpoint sirve para obtener las coordenadas geograficas de una calle.
 
-Recibe como parametros la calle escrita en lenguaje natural y devuelve todas las posibles opciones con sus respectivas coordenadas.
+Recibe como parametros la calle escrita en lenguaje natural y devuelve todas las posibles opciones con sus respectivas coordenadas. *Mirar el apartado de respuestas*.
 
 ```
 GET /normalizar?maxOptions=10&direccion=calle&callback=callback
 ```
 
 Se debe realizar sobre el servidor `https://servicios.usig.buenosaires.gob.ar/`
+
+La respuesta puede llegar a traer las coordenadas, esto pasa generalmente cuando se pide direcciones que no son de CABA. No es obligatorio usar el `exclude=caba`, con poner la direcci&oacute;n con el partido (*ej: Almirante Brown*) funciona.
 
 ## Par&aacute;metros
 
@@ -300,6 +302,33 @@ jsonp_cb({
       "nombre_localidad":"CABA",
       "nombre_partido":"CABA",
       "tipo":"calle_y_calle"
+    }
+  ]
+})
+```
+
+### Respuesta con coordeandas
+Se pide la direccion: `Presidente Rivadavia, Almirante Brown`.
+```
+> https://servicios.usig.buenosaires.gob.ar/normalizar?maxOptions=3&direccion=Presidente%20Rivadavia%202500%2C%20Almirante%20Brown&callback=json_p
+json_p({
+  "direccionesNormalizadas":[
+    {
+      "altura":2500,
+      "cod_calle":303850,
+      "cod_calle_cruce":null,
+      "cod_partido":"almirante_brown",
+      "coordenadas":{
+        "srid":4326,
+        "x":-58.4004731,
+        "y":-34.8640247
+      },
+      "direccion":"Presidente Rivadavia 2500, Almirante Brown",
+      "nombre_calle":"Presidente Rivadavia",
+      "nombre_calle_cruce":"",
+      "nombre_localidad":"Longchamps",
+      "nombre_partido":"Almirante Brown",
+      "tipo":"calle_altura"
     }
   ]
 })
