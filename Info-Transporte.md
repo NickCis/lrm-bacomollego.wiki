@@ -3,7 +3,7 @@ Este endpoint sirve para obtener informaci&oacute;n del transporte de una posici
 Recibe como par&aacute;metros las coordenadas en [`tmerc`](Conversion-de-coordenadas).
 
 ```
-GET 2.0/info_transporte/?
+GET /2.0/info_transporte/?
 ```
 
 Se debe realizar sobre el servidor `https://recorridos.usig.buenosaires.gob.ar/`
@@ -19,7 +19,7 @@ Se debe realizar sobre el servidor `https://recorridos.usig.buenosaires.gob.ar/`
 ## Respuesta
 
 ```
-> https://recorridos.usig.buenosaires.gob.ar/2.0/info_transporte/?callback=jsonp_cb&x=105728.97042615821&y=102163.1409316005&_=1447470636764
+> https://recorridos.usig.buenosaires.gob.ar/2.0/info_transporte/?callback=jsonp_cb&x=105728.97042615821&y=102163.1409316005
 jsonp_cb({
   "info":{
     "bus":[
